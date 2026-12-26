@@ -1,0 +1,66 @@
+Git is a local repository
+
+Git hub is a cloud based repository
+
+2) How git hub is used in software industries?
+
+Different dev's are used to work and they will assign the different task
+after completing their task they will merge the code By using the these GitHub.
+
+Git need to install in your local to push the code into the GitHub server.
+
+3) What are different types of tracking present in the code.
+
+plain color: which means untracked file.(Working directory)
+Red color: committed file and yet need to push in the server.(staging area)
+Green color: committed file.(git repository).
+bule color: Remote file present in the GitHub server.
+
+4) How many options are present to add git in your folder.
+A) Two options are present.
+1. By cloning the repo from the GitHub server.
+2. By initializing the git project in your server.
+
+After creating the project in your local follow below steps:
+-----------------------------------------------------------
+1. git init
+
+2) git config --global user.name " "
+
+3) git config --global user.email "pinnikabiswanth@gmail.com"
+
+4) git add -A
+
+5) git commit -m "pushing"
+
+6) git push origin main
+
+7) git pull origin main
+
+8) rm rf to delete the repository.
+
+git diff -> comparing the files in version control systems
+By using f-git diff we can see the difference between working directory and staging directory,
+
+The Last commit always knows as HEAD
+
+to get the head of the file
+
+-> git diff HEAD index.txt
+
+Q) To see the difference in file content between staged copy and last commit.
+A) git diff --staged HEAD index.txt
+
+
+Q) to get the ID of the commit's
+A) git log --oneline
+
+Q) to see the difference in content between 2 Branches.
+A) The two branches are master test.
+git diff master test --> it shows all difference between master branch and testbranch.
+
+Q) To see the difference between in Content between local and remote repositories
+A) git diff master origin/ master
+
+Q) 
+
